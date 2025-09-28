@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio of Mahesh Pujari</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        /* Custom Styles */
+        body {
+            background-color: #f4f7fc;
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #0066cc;
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+            border-bottom: 4px solid #003366;
+        }
+
+        /* Circular Image Styling */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 40%;
+            object-fit: cover;
+            background-color: black;
+            border: 4px solid #ffffff;
+            margin-bottom: 20px;
+            max-width: 100%;  /* Ensure it scales with screen size */
+            height: auto;  /* Keep aspect ratio */
+        }
+
+        h1, h2, h3 {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        h1 {
+            font-size: 3rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-top: 10px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0066cc;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        .project-card a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .review-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .review-card:hover {
+            transform: scale(1.05);
+        }
+
+        .social-icons a {
+            color: #007bff;
+            margin: 0 10px;
+            font-size: 1.5rem;
+        }
+
+        .social-icons a:hover {
+            color: #003366;
+        }
+
+        .highlight-list li {
+            font-size: 1.1rem;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Navbar for mobile devices */
+        .navbar-brand {
+            font-size: 1.5rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 767px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+
+            header h2 {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.25rem;
+            }
+
+            footer p {
+                font-size: 0.9rem;
+            }
+
+            .section {
+                padding: 15px;  /* Less padding on smaller screens */
+            }
+
+            .profile-img {
+                width: 120px; /* Reduce size on smaller screens */
+                height: 120px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header Section -->
+<header>
+    <!-- Add your image here -->
+    <img src="WhatsApp Image 2025-02-08 at 19.28.27_3ab64bf8.jpg" alt="Mahesh Pujari" class="profile-img">
+    <h1>Mahesh Pujari</h1>
+    <h2>Frontend Developer</h2>
+    <p><a href="#projects" class="text-white">Projects</a> | <a href="#contact" class="text-white">Contact</a> | <a href="#about" class="text-white">About</a></p>
+</header>
+
+<!-- Navbar Section -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="#">Mahesh Pujari</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Container for Portfolio -->
+<div class="container my-5">
+    <div class="row">
+
+        <!-- Portfolio Highlights Section -->
+        <div class="col-sm-12 col-md-4">
+            <div class="section">
+                <h3 class="section-title">Portfolio Highlights</h3>
+                <ul class="highlight-list">
+                    <li>Responsive HTML Layouts</li>
+                    <li>E-commerce Storefront</li>
+                    <li>Interactive Form Designs</li>
+                    <li>Real-Time Event Countdown</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Career & Achievements Section -->
+        <div class="col-sm-12 col-md-4">
+            <div class="section">
+                <h3 class="section-title">Career Achievements</h3>
+                <p>Frontend Developer (Fresher)</p>
+                <p><a href="https://www.linkedin.com/in/mahesh-pujari-223677176" target="_blank" class="btn btn-outline-primary">View My LinkedIn Profile</a></p>
+
+                <h3 class="section-title">Community Involvement</h3>
+                <p>Active participant in developer forums. Regular contributions to GitHub and blog posts about frontend technologies.</p>
+            </div>
+        </div>
+
+        <!-- Academic Qualifications Section -->
+        <div class="col-sm-12 col-md-4">
+            <div class="section">
+                <h3 class="section-title">Academic Qualifications</h3>
+                <p>BSc in Information Technology (Mumbai University, 2021)</p>
+                <h5>Specializations:</h5>
+                <ul>
+                    <li>Advanced JavaScript Techniques</li>
+                    <li>Web Accessibility Standards</li>
+                    <li>Systems Analysis & Design</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="text-center mb-4">Featured Projects</h2>
+        <div class="row">
+            <div class="col-sm-12 col-md-4 mb-4">
+                <div class="project-card card">
+                    <h3>Quiz Game</h3>
+                    <p>An interactive quiz game built with HTML, CSS, and JavaScript to test knowledge.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 mb-4">
+                <div class="project-card card">
+                    <h3>Mini Calculator</h3>
+                    <p>A simple calculator to perform basic arithmetic operations built with HTML, CSS, and JavaScript.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 mb-4">
+                <div class="project-card card">
+                    <h3>Rock Paper Scissors</h3>
+                    <p>Play Rock Paper Scissors against the computer with this interactive web game.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews mb-5">
+        <h2 class="text-center mb-4">What People Say</h2>
+        <div class="row">
+            <div class="col-sm-12 col-md-4">
+                <div class="review-card card">
+                    <p>"Mahesh consistently delivers high-quality solutions that exceed expectations."</p>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4">
+                <div class="review-card card">
+                    <p>"Mahesh is known for his precise attention to detail and his ability to mentor younger developers."</p>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4">
+                <div class="review-card card">
+                    <p>"Mahesh's problem-solving skills have been instrumental in our success."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="mb-5">
+        <h2 class="text-center mb-4">Contact Me</h2>
+        <div class="row">
+            <div class="col-sm-12 col-md-6">
+                <p>If you'd like to collaborate on a project or just want to say hello, feel free to reach out!</p>
+            </div>
+            <div class="col-sm-12 col-md-6">
+                <div class="social-icons text-center">
+                    <a href="https://www.linkedin.com/in/mahesh-pujari-223677176" target="_blank" class="fab fa-linkedin"></a>
+                    <a href="https://github.com/maheshpujari" target="_blank" class="fab fa-github"></a>
+                    <a href="mailto:maheshpujari@example.com" class="fab fa-envelope"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Footer Section -->
+<footer>
+    <p>© 2025 All Rights Reserved by Mahesh Pujari</p>
+</footer>
+
+<!-- Bootstrap JS & Popper.js -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
